@@ -180,15 +180,17 @@
     letter-spacing: .3px;
   }
   .skills {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 18px;
     list-style: none;
     padding: 0;
     max-width: 960px;
     margin: 0 auto;
   }
-  .skill {
+    .skill {
+    flex: 0 0 180px;
     position: relative;
     background: #fff;
     border: 2px solid var(--pink-300);
@@ -386,7 +388,7 @@
     <li class="skill"><span class="skill-num">3</span><div class="skill-name">Техніка для волосся</div></li>
     <li class="skill"><span class="skill-num">4</span><div class="skill-name">Прикраси та аксесуари</div></li>
     <li class="skill"><span class="skill-num">5</span><div class="skill-name">Одяг</div></li>
-    <li class="skill"><span class="skill-num">5</span><div class="skill-name">дім та затишок</div></li>
+    <li class="skill"><span class="skill-num">6</span><div class="skill-name">дім та затишок</div></li>
   </ul>
 </section>
 
